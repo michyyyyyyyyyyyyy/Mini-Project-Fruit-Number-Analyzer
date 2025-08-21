@@ -1,0 +1,105 @@
+/* General Layout */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #39a4c5, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px;
+}
+
+.container {
+  width: 700px;
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 25px;
+}
+
+/* Card Style */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  margin-bottom: 25px;
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #333;
+  border-left: 4px solid #d53369;
+  padding-left: 10px;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #444;
+}
+
+input {
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.fruits {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px;
+  background: linear-gradient(90deg, #d4616a, #e01627);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #5b86e5, #36d1dc);
+}
+
+/* Results Section */
+.hidden {
+  display: none;
+}
+
+.result-section {
+  margin-bottom: 15px;
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.result-section h3 {
+  margin: 0 0 8px 0;
+  color: #d53369;
+  font-size: 16px;
+}
+
+.result-section p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}

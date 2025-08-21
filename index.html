@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fruit & Number Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Fruit & Number Analyzer</h1>
+
+    <!-- Input Form -->
+    <form id="analyzerForm" class="card">
+      <h2>Enter Your Information</h2>
+
+      <label>Name</label>
+      <input type="text" id="name" required>
+
+      <label>Number</label>
+      <input type="number" id="number" required>
+
+      <label>Sentence</label>
+      <input type="text" id="sentence" required>
+
+      <label>Your Favorite Fruits</label>
+      <div class="fruits">
+        <input type="text" id="fruit1" placeholder="First fruit" required>
+        <input type="text" id="fruit2" placeholder="Second fruit" required>
+        <input type="text" id="fruit3" placeholder="Third fruit" required>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <!-- Results Card -->
+    <div id="results" class="card hidden">
+      <h2>📊 Results</h2>
+      <div id="output"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
